@@ -468,7 +468,6 @@
       () => { const from = opr(); return ['bars', `<b>Team ${pick(TEAMS)}</b> OPR rose from ${from} to ${(+from + 0.4 + Math.random() * 1.6).toFixed(1)}`]; },
       () => ['clock', `<b>Q${q + 1} queuing</b> Teams heading to the field`],
       () => ['edit', `<b>${pick(SCOUTS)} scouted ${pick(TEAMS)}</b> Entry synced to all devices`],
-      () => ['layout', `<b>Trading card refreshed</b> Team ${pick(TEAMS)}`],
     ];
 
     const age = created => {
@@ -516,22 +515,12 @@
     });
   }
 
-  // rankings chart + trading card numbers wander a bit
+  // rankings chart bars wander a bit
   function drift() {
     const bars = $$('#distBars i');
     const shape = [14, 32, 58, 100, 84, 46, 22, 10];
     loop($('#rankings'), 3200, () => {
       bars.forEach((bar, i) => { bar.style.height = `${Math.max(6, Math.min(100, shape[i] + rand(-9, 9)))}%`; });
-    });
-
-    let oprValue = 48.2, avgValue = 142, high = 166;
-    loop($('#trading-cards'), 4200, () => {
-      oprValue = Math.max(46.5, Math.min(50.5, oprValue + (Math.random() - 0.45) * 0.8));
-      avgValue = Math.max(138, Math.min(148, avgValue + rand(-1, 2)));
-      if (Math.random() < 0.2) high += rand(1, 3);
-      swapText($('#tcOpr'), oprValue.toFixed(1));
-      swapText($('#tcAvg'), avgValue);
-      swapText($('#tcHigh'), high);
     });
   }
 

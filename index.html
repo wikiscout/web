@@ -58,7 +58,6 @@
       <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
       <symbol id="i-clipboard" viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></symbol>
       <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
-      <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
       <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
       <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></symbol>
       <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
@@ -87,7 +86,6 @@
       <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
       <symbol id="i-code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
       <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol>
-      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
       <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.6-2.66-.31-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.7.8.58A12 12 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></symbol>
     </defs>
   </svg>
@@ -190,8 +188,6 @@
               <div class="app-item"><svg class="i"><use href="#i-target"/></svg>Match scouting</div>
               <div class="app-item"><svg class="i"><use href="#i-clipboard"/></svg>View data</div>
               <div class="app-item"><svg class="i"><use href="#i-activity"/></svg>Stats</div>
-              <div class="app-group">Team</div>
-              <div class="app-item"><svg class="i"><use href="#i-layout"/></svg>Trading card</div>
               <div class="app-group">Account</div>
               <div class="app-item"><svg class="i"><use href="#i-user"/></svg>Team members</div>
               <div class="app-item"><svg class="i"><use href="#i-sliders"/></svg>Settings</div>
@@ -235,7 +231,6 @@
                   <span class="m-btn"><svg class="i"><use href="#i-calendar"/></svg>Matches</span>
                   <span class="m-btn"><svg class="i"><use href="#i-trophy"/></svg>Rankings</span>
                   <span class="m-btn"><svg class="i"><use href="#i-users"/></svg>Team members</span>
-                  <span class="m-btn"><svg class="i"><use href="#i-layout"/></svg>Trading card</span>
                   <span class="m-btn"><svg class="i"><use href="#i-clipboard"/></svg>View data</span>
                 </div>
 
@@ -402,7 +397,7 @@
               <div class="stage-icon"><svg class="i"><use href="#i-database"/></svg></div>
               <h4>Your data</h4>
               <span class="host">D1, R2</span>
-              <p>Scouting entries and notes live in a D1 database. Robot photos and trading card art live in R2.</p>
+              <p>Scouting entries and notes live in a D1 database. Robot photos live in R2.</p>
             </li>
             <li class="stage">
               <div class="stage-icon"><svg class="i"><use href="#i-monitor"/></svg></div>
@@ -751,15 +746,15 @@
                 <p>
                   WikiScout syncs data across all devices in real time. When a match finishes, scores
                   update instantly. When a scout submits data from the stands, it appears on the
-                  dashboard immediately. Rankings recalculate, OPR adjusts, trading cards update. No
-                  refreshing, no waiting. Just live scouting.
+                  dashboard immediately. Rankings recalculate and OPR adjusts. No refreshing, no
+                  waiting. Just live scouting.
                 </p>
                 <ul class="ticks">
                   <li><svg class="i"><use href="#i-check"/></svg>Match scores update the moment they're posted</li>
                   <li><svg class="i"><use href="#i-check"/></svg>Rankings and OPR recalculate after every match</li>
                   <li><svg class="i"><use href="#i-check"/></svg>Scouting data syncs across all team members instantly</li>
                   <li><svg class="i"><use href="#i-check"/></svg>Phone scouts feed data directly to the desktop dashboard</li>
-                  <li><svg class="i"><use href="#i-check"/></svg>Trading cards and analytics auto-refresh with new data</li>
+                  <li><svg class="i"><use href="#i-check"/></svg>Analytics auto-refresh with new data</li>
                 </ul>
               </div>
               <div class="feature-visual mock" role="img" aria-label="A live event feed listing matches finishing, rankings changing and scouting entries arriving.">
@@ -836,7 +831,7 @@
               </div>
             </article>
 
-            <article class="feature feature--half reveal" id="view-data">
+            <article class="feature feature--wide feature--flip reveal" id="view-data">
               <div class="feature-copy">
                 <p class="eyebrow">View data</p>
                 <h3>All your intel. One place.</h3>
@@ -879,48 +874,6 @@
                       <div class="vd-m"><div class="vd-m-head"><b>Qualifier 23</b><span class="res"><span class="r">105</span> – <span class="bl dim">98</span></span><svg class="i"><use href="#i-chevron"/></svg></div></div>
                       <div class="vd-m"><div class="vd-m-head"><b>Qualifier 15</b><span class="res"><span class="r dim">92</span> – <span class="bl">117</span></span><svg class="i"><use href="#i-chevron"/></svg></div></div>
                     </div>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <article class="feature feature--half reveal" id="trading-cards">
-              <div class="feature-copy">
-                <p class="eyebrow">Trading cards</p>
-                <h3>Collectible cards. For every team.</h3>
-                <p>
-                  Every team at the event gets a beautifully designed trading card with their key
-                  stats, win/loss record, OPR and rank. It's a fun way to share team performance:
-                  compare cards with your alliance partners or show off your team's stats to other
-                  scouts.
-                </p>
-                <ul class="ticks">
-                  <li><svg class="i"><use href="#i-check"/></svg>Auto-generated trading card for every team</li>
-                  <li><svg class="i"><use href="#i-check"/></svg>Key stats: OPR, rank, W/L, average score</li>
-                  <li><svg class="i"><use href="#i-check"/></svg>Share and compare with alliance partners</li>
-                  <li><svg class="i"><use href="#i-check"/></svg>Quick-glance summary of any team's performance</li>
-                </ul>
-              </div>
-              <div class="feature-visual tc-stage" role="img" aria-label="A trading card for team 5962 showing rank, record, OPR, average score, high score and strength of schedule.">
-                <div class="tc" aria-hidden="true">
-                  <div class="tc-rank"><svg class="i i-fill"><use href="#i-star"/></svg>Rank #1</div>
-                  <div class="tc-num">5962</div>
-                  <div class="tc-event">Tampa Qualifier</div>
-                  <svg class="tc-bot" viewBox="0 0 130 100" aria-hidden="true">
-                    <rect x="60" y="4" width="10" height="26" rx="3" fill="#71717a"/>
-                    <circle cx="65" cy="6" r="6" fill="#22c38e"/>
-                    <rect x="34" y="26" width="62" height="26" rx="5" fill="#9a9ca3"/>
-                    <circle cx="52" cy="39" r="6" fill="#18181b"/><circle cx="78" cy="39" r="6" fill="#18181b"/>
-                    <rect x="22" y="46" width="86" height="38" rx="5" fill="#f59e0b"/>
-                    <text x="65" y="72" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" font-weight="700" fill="#18181b">5962</text>
-                    <circle cx="30" cy="86" r="11" fill="#3f3f46"/><circle cx="100" cy="86" r="11" fill="#3f3f46"/>
-                  </svg>
-                  <div class="tc-record"><span>10W–2L–0T</span><span>Mecanum</span></div>
-                  <div class="tc-stats">
-                    <div><b id="tcOpr">48.2</b><span>OPR</span></div>
-                    <div><b id="tcAvg">142</b><span>Avg score</span></div>
-                    <div><b id="tcHigh">166</b><span>High score</span></div>
-                    <div><b id="tcSos">1.15</b><span>SoS</span></div>
                   </div>
                 </div>
               </div>
