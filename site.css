@@ -458,7 +458,7 @@ svg { display: block; }
   display: inline-block;
   width: 7px;
   height: 7px;
-  margin-right: 0.4em;
+  margin-right: 0.55em;
   border-radius: 50%;
   background: var(--green);
   vertical-align: 0.08em;
